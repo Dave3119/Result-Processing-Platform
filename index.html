@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harvard University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="IMG-20250812-WA0078.jpg" type="image/x-icon">
+</head>
+<body>
+    <div id="parent">
+        <div id="form">
+            <form method="post" id="work">
+                <img src="IMG-20250812-WA0078.jpg" alt="" height="100vh" style="margin-left: 40%;" id="logo">
+                <h1 style="text-align: center; color: rgb(216, 213, 207);">Harvard University <br> 3RD Term Examination</h1>
+               
+                <input type="text" id="fullname" placeholder="Enter Fullname" oninput="one()" style="width: 46%;">
+                <select name="level" id="level" style="width: 40%; margin-left: 6.5%;" onchange="one()">
+                    <option value="">--Class--</option>
+                    <option value="JSS1">JSS1</option>
+                    <option value="JSS2">JSS2</option>
+                    <option value="JSS3">JSS3</option>
+                    <option value="SSS1">SSS1</option>
+                    <option value="SSS2">SSS2</option>
+                    <option value="SSS3">SSS3</option>
+                </select><br><br>
+            <select name="sub1" id="sub1" onchange="one()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub1t1" oninput="one()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub1t2" oninput="one()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub1exam" oninput="one()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub1total" oninput="one()" readonly style="width: 18%;"><br><br>
+            </form>
+            <form method="post">
+             <select name="sub2" id="sub2" onchange="two()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub2t1" oninput="two()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub2t2" oninput="two()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub2exam" oninput="two()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub2total" oninput="two()" readonly style="width: 18%;"><br><br>
+            </form>
+            <form>
+             <select name="sub3" id="sub3" onchange="three()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub3t1" oninput="three()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub3t2" oninput="three()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub3exam" oninput="three()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub3total" oninput="three()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub4" id="sub4" onchange="four()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub4t1" oninput="four()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub4t2" oninput="four()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub4exam" oninput="four()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub4total" oninput="four()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub5" id="sub5" onchange="five()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub5t1" oninput="five()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub5t2" oninput="five()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub5exam" oninput="five()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub5total" oninput="five()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub6" id="sub6" onchange="six()">
+                <option value="--Subject--">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub6t1" oninput="six()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub6t2" oninput="six()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub6exam" oninput="six()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub6total" oninput="six()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub7" id="sub7" onchange="seven()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub7t1" oninput="seven()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub7t2" oninput="seven()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub7exam" oninput="seven()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub7total" oninput="seven()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub8" id="sub8" onchange="eight()">
+                <option value="">--Subject--</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub8t1" oninput="eight()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub8t2" oninput="eight()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub8exam" oninput="eight()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub8total" oninput="eight()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            <form method="post">
+             <select name="sub9" id="sub9">
+                <option value="">--Subject--</option>
+                <option value="English">English</option>
+                <option value="Biology">Biology</option>
+                <option value="Chemistry">Chemistry</option>
+                <option value="Physics">Physics</option>
+                <option value="Economics">Economics</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Geography">Geography</option>
+                <option value="Further Math">Further Math</option>
+            </select>
+            <input type="text" placeholder="Test 1" name="test1" id="sub9t1" oninput="nine()" style="width: 18%;">
+            <input type="text" placeholder="Test 2" name="test2" id="sub9t2" oninput="nine()" style="width: 18%;">
+            <input type="text" placeholder="Exam" name="exam" id="sub9exam" oninput="nine()"style="width: 18%;">
+            <input type="text" placeholder="Total" name="total" id="sub9total" oninput="nine()" readonly style="width: 18%;">
+            <br><br>
+            </form>
+            
+           
+            <script>
+                let today=new Date();
+                let hour=today.getHours();
+
+                if (hour>=0 && hour<12){
+                    alert(`Good Morning`)
+                }
+                else if(hour>=12 && hour<16){
+                    alert(`Good Afternoon`)
+                }
+                else if(hour>=16 && hour<19){
+                    alert(`Good Evening`)
+                }
+                else if(hour>=19 && hour<0){
+                    alert(`Good Night`)
+                }
+                
+
+                function one(){
+                    let fullname=document.getElementById("fullname").value;
+                    let level=document.getElementById("level").value;
+                    
+                    let sub1=document.getElementById("sub1").value;
+                    let sub1t1=document.getElementById("sub1t1").value;
+                    let sub1t2=document.getElementById("sub1t2").value;
+                    let sub1exam=document.getElementById("sub1exam").value;
+                    let sub1result=Number(sub1t1) + Number(sub1t2) + Number(sub1exam);
+                    let sub1total=document.getElementById("sub1total").value=sub1result;
+                    
+                    document.getElementById("rfullname").innerHTML=fullname;
+                    document.getElementById("rclass").innerHTML=level;
+                    document.getElementById("rsub1").innerHTML=sub1;
+                    document.getElementById("rsub1total").innerHTML=sub1result;
+
+        if (sub1total >= 70 && sub1total <= 100) {
+            document.getElementById("rsub1grade").innerHTML="A";
+            document.getElementById("rsub1remark").innerHTML="Excellent"
+        } else if (sub1total >= 60 && sub1total <= 69) {
+           document.getElementById("rsub1grade").innerHTML="B";
+            document.getElementById("rsub1remark").innerHTML="V.Good";
+        } else if (sub1total >= 50 && sub1total <= 59) {
+            document.getElementById("rsub1grade").innerHTML="C";
+            document.getElementById("rsub1remark").innerHTML="Good";
+        } else if (sub1total >= 45 && sub1total<=49) {
+            document.getElementById("rsub1grade").innerHTML="D";
+            document.getElementById("rsub1remark").innerHTML="Fair";
+        } else if (sub1total >= 40 && sub1total <= 44) {
+            document.getElementById("rsub1grade").innerHTML="E";
+            document.getElementById("rsub1remark").innerHTML="Poor";
+        } else if (sub1total >= 0 && sub1total <= 39) {
+            document.getElementById("rsub1grade").innerHTML="F";
+            document.getElementById("rsub1remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub1remark").innerHTML="No Result"
+        }
+    }
+
+    function two(){
+                    let sub2=document.getElementById("sub2").value;
+                    let sub2t1=document.getElementById("sub2t1").value;
+                    let sub2t2=document.getElementById("sub2t2").value;
+                    let sub2exam=document.getElementById("sub2exam").value;
+                    let sub2result=Number(sub2t1) + Number(sub2t2) + Number(sub2exam);
+                    let sub2total=document.getElementById("sub2total").value=sub2result;
+                    
+                  
+                    document.getElementById("rsub2").innerHTML=sub2;
+                    document.getElementById("rsub2total").innerHTML=sub2result;
+
+        if (sub2total >= 70 && sub2total <= 100) {
+            document.getElementById("rsub2grade").innerHTML="A";
+            document.getElementById("rsub2remark").innerHTML="Excellent"
+        } else if (sub2total >= 60 && sub2total <= 69) {
+           document.getElementById("rsub2grade").innerHTML="B";
+            document.getElementById("rsub2remark").innerHTML="V.Good";
+        } else if (sub2total >= 50 && sub2total <= 59) {
+            document.getElementById("rsub2grade").innerHTML="C";
+            document.getElementById("rsub2remark").innerHTML="Good";
+        } else if (sub2total >= 45 && sub2total<=49) {
+            document.getElementById("rsub2grade").innerHTML="D";
+            document.getElementById("rsub2remark").innerHTML="Fair";
+        } else if (sub2total >= 40 && sub2total <= 44) {
+            document.getElementById("rsub2grade").innerHTML="E";
+            document.getElementById("rsub2remark").innerHTML="Poor";
+        } else if (sub2total >= 0 && sub2total <= 39) {
+            document.getElementById("rsub2grade").innerHTML="F";
+            document.getElementById("rsub2remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub2remark").innerHTML="No Result"
+        }
+    }
+
+    function three(){
+                    let sub3=document.getElementById("sub3").value;
+                    let sub3t1=document.getElementById("sub3t1").value;
+                    let sub3t2=document.getElementById("sub3t2").value;
+                    let sub3exam=document.getElementById("sub3exam").value;
+                    let sub3result=Number(sub3t1) + Number(sub3t2) + Number(sub3exam);
+                    let sub3total=document.getElementById("sub3total").value=sub3result;
+                    
+                  
+                    document.getElementById("rsub3").innerHTML=sub3;
+                    document.getElementById("rsub3total").innerHTML=sub3result;
+
+        if (sub3total >= 70 && sub3total <= 100) {
+            document.getElementById("rsub3grade").innerHTML="A";
+            document.getElementById("rsub3remark").innerHTML="Excellent"
+        } else if (sub3total >= 60 && sub3total <= 69) {
+           document.getElementById("rsub3grade").innerHTML="B";
+            document.getElementById("rsub3remark").innerHTML="V.Good";
+        } else if (sub3total >= 50 && sub3total <= 59) {
+            document.getElementById("rsub3grade").innerHTML="C";
+            document.getElementById("rsub3remark").innerHTML="Good";
+        } else if (sub3total >= 45 && sub3total<=49) {
+            document.getElementById("rsub3grade").innerHTML="D";
+            document.getElementById("rsub3remark").innerHTML="Fair";
+        } else if (sub3total >= 40 && sub3total <= 44) {
+            document.getElementById("rsub3grade").innerHTML="E";
+            document.getElementById("rsub3remark").innerHTML="Poor";
+        } else if (sub3total >= 0 && sub3total <= 39) {
+            document.getElementById("rsub3grade").innerHTML="F";
+            document.getElementById("rsub3remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub3remark").innerHTML="No Result"
+        }
+    }
+
+    function four(){
+                    let sub4=document.getElementById("sub4").value;
+                    let sub4t1=document.getElementById("sub4t1").value;
+                    let sub4t2=document.getElementById("sub4t2").value;
+                    let sub4exam=document.getElementById("sub4exam").value;
+                    let sub4result=Number(sub4t1) + Number(sub4t2) + Number(sub4exam);
+                    let sub4total=document.getElementById("sub4total").value=sub4result;
+                    
+                  
+                    document.getElementById("rsub4").innerHTML=sub4;
+                    document.getElementById("rsub4total").innerHTML=sub4result;
+
+        if (sub4total >= 70 && sub4total <= 100) {
+            document.getElementById("rsub4grade").innerHTML="A";
+            document.getElementById("rsub4remark").innerHTML="Excellent"
+        } else if (sub4total >= 60 && sub4total <= 69) {
+           document.getElementById("rsub4grade").innerHTML="B";
+            document.getElementById("rsub4remark").innerHTML="V.Good";
+        } else if (sub4total >= 50 && sub4total <= 59) {
+            document.getElementById("rsub4grade").innerHTML="C";
+            document.getElementById("rsub4remark").innerHTML="Good";
+        } else if (sub4total >= 45 && sub4total<=49) {
+            document.getElementById("rsub4grade").innerHTML="D";
+            document.getElementById("rsub4remark").innerHTML="Fair";
+        } else if (sub4total >= 40 && sub4total <= 44) {
+            document.getElementById("rsub4grade").innerHTML="E";
+            document.getElementById("rsub4remark").innerHTML="Poor";
+        } else if (sub4total >= 0 && sub4total <= 39) {
+            document.getElementById("rsub4grade").innerHTML="F";
+            document.getElementById("rsub4remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub4remark").innerHTML="No Result"
+        }
+    }
+
+    function five(){
+                    let sub5=document.getElementById("sub5").value;
+                    let sub5t1=document.getElementById("sub5t1").value;
+                    let sub5t2=document.getElementById("sub5t2").value;
+                    let sub5exam=document.getElementById("sub5exam").value;
+                    let sub5result=Number(sub5t1) + Number(sub5t2) + Number(sub5exam);
+                    let sub5total=document.getElementById("sub5total").value=sub5result;
+                    
+                  
+                    document.getElementById("rsub5").innerHTML=sub5;
+                    document.getElementById("rsub5total").innerHTML=sub5result;
+
+        if (sub5total >= 70 && sub5total <= 100) {
+            document.getElementById("rsub5grade").innerHTML="A";
+            document.getElementById("rsub5remark").innerHTML="Excellent"
+        } else if (sub5total >= 60 && sub5total <= 69) {
+           document.getElementById("rsub5grade").innerHTML="B";
+            document.getElementById("rsub5remark").innerHTML="V.Good";
+        } else if (sub5total >= 50 && sub5total <= 59) {
+            document.getElementById("rsub5grade").innerHTML="C";
+            document.getElementById("rsub5remark").innerHTML="Good";
+        } else if (sub5total >= 45 && sub5total<=49) {
+            document.getElementById("rsub5grade").innerHTML="D";
+            document.getElementById("rsub5remark").innerHTML="Fair";
+        } else if (sub5total >= 40 && sub5total <= 44) {
+            document.getElementById("rsub5grade").innerHTML="E";
+            document.getElementById("rsub5remark").innerHTML="Poor";
+        } else if (sub5total >= 0 && sub5total <= 39) {
+            document.getElementById("rsub5grade").innerHTML="F";
+            document.getElementById("rsub5remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub5remark").innerHTML="No Result"
+        }
+    }
+
+     function six(){
+                    let sub6=document.getElementById("sub6").value;
+                    let sub6t1=document.getElementById("sub6t1").value;
+                    let sub6t2=document.getElementById("sub6t2").value;
+                    let sub6exam=document.getElementById("sub6exam").value;
+                    let sub6result=Number(sub6t1) + Number(sub6t2) + Number(sub6exam);
+                    let sub6total=document.getElementById("sub6total").value=sub6result;
+                    
+                  
+                    document.getElementById("rsub6").innerHTML=sub6;
+                    document.getElementById("rsub6total").innerHTML=sub6result;
+
+        if (sub6total >= 70 && sub6total <= 100) {
+            document.getElementById("rsub6grade").innerHTML="A";
+            document.getElementById("rsub6remark").innerHTML="Excellent"
+        } else if (sub6total >= 60 && sub6total <= 69) {
+           document.getElementById("rsub6grade").innerHTML="B";
+            document.getElementById("rsub6remark").innerHTML="V.Good";
+        } else if (sub6total >= 50 && sub6total <= 59) {
+            document.getElementById("rsub6grade").innerHTML="C";
+            document.getElementById("rsub6remark").innerHTML="Good";
+        } else if (sub6total >= 45 && sub6total<=49) {
+            document.getElementById("rsub6grade").innerHTML="D";
+            document.getElementById("rsub6remark").innerHTML="Fair";
+        } else if (sub6total >= 40 && sub6total <= 44) {
+            document.getElementById("rsub6grade").innerHTML="E";
+            document.getElementById("rsub6remark").innerHTML="Poor";
+        } else if (sub6total >= 0 && sub6total <= 39) {
+            document.getElementById("rsub6grade").innerHTML="F";
+            document.getElementById("rsub6remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub6remark").innerHTML="No Result"
+        }
+    }
+
+     function seven(){
+                    let sub7=document.getElementById("sub7").value;
+                    let sub7t1=document.getElementById("sub7t1").value;
+                    let sub7t2=document.getElementById("sub7t2").value;
+                    let sub7exam=document.getElementById("sub7exam").value;
+                    let sub7result=Number(sub7t1) + Number(sub7t2) + Number(sub7exam);
+                    let sub7total=document.getElementById("sub8total").value=sub7result;
+                    
+                  
+                    document.getElementById("rsub7").innerHTML=sub7;
+                    document.getElementById("rsub7total").innerHTML=sub7result;
+
+        if (sub7total >= 70 && sub7total <= 100) {
+            document.getElementById("rsub7grade").innerHTML="A";
+            document.getElementById("rsub7remark").innerHTML="Excellent"
+        } else if (sub7total >= 60 && sub7total <= 69) {
+           document.getElementById("rsub7grade").innerHTML="B";
+            document.getElementById("rsub7remark").innerHTML="V.Good";
+        } else if (sub7total >= 50 && sub7total <= 59) {
+            document.getElementById("rsub7grade").innerHTML="C";
+            document.getElementById("rsub7remark").innerHTML="Good";
+        } else if (sub7total >= 45 && sub7total<=49) {
+            document.getElementById("rsub7grade").innerHTML="D";
+            document.getElementById("rsub7remark").innerHTML="Fair";
+        } else if (sub7total >= 40 && sub7total <= 44) {
+            document.getElementById("rsub7grade").innerHTML="E";
+            document.getElementById("rsub7remark").innerHTML="Poor";
+        } else if (sub7total >= 0 && sub67otal <= 39) {
+            document.getElementById("rsub7grade").innerHTML="F";
+            document.getElementById("rsub7remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub7remark").innerHTML="No Result"
+        }
+    }
+
+    function eight(){
+                    let sub8=document.getElementById("sub8").value;
+                    let sub8t1=document.getElementById("sub8t1").value;
+                    let sub8t2=document.getElementById("sub8t2").value;
+                    let sub8exam=document.getElementById("sub8exam").value;
+                    let sub8result=Number(sub8t1) + Number(sub8t2) + Number(sub8exam);
+                    let sub8total=document.getElementById("sub8total").value=sub8result;
+                    
+                  
+                    document.getElementById("rsub8").innerHTML=sub8;
+                    document.getElementById("rsub8total").innerHTML=sub8result;
+
+        if (sub8total >= 70 && sub8total <= 100) {
+            document.getElementById("rsub8grade").innerHTML="A";
+            document.getElementById("rsub8remark").innerHTML="Excellent"
+        } else if (sub8total >= 60 && sub8total <= 69) {
+           document.getElementById("rsub8grade").innerHTML="B";
+            document.getElementById("rsub8remark").innerHTML="V.Good";
+        } else if (sub8total >= 50 && sub8total <= 59) {
+            document.getElementById("rsub8grade").innerHTML="C";
+            document.getElementById("rsub8remark").innerHTML="Good";
+        } else if (sub8total >= 45 && sub8total<=49) {
+            document.getElementById("rsub8grade").innerHTML="D";
+            document.getElementById("rsub8remark").innerHTML="Fair";
+        } else if (sub8total >= 40 && sub8total <= 44) {
+            document.getElementById("rsub8grade").innerHTML="E";
+            document.getElementById("rsub8remark").innerHTML="Poor";
+        } else if (sub8total >= 0 && sub68otal <= 39) {
+            document.getElementById("rsub8grade").innerHTML="F";
+            document.getElementById("rsub8remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub8remark").innerHTML="No Result"
+        }
+    }
+
+     function nine(){
+                    let sub9=document.getElementById("sub9").value;
+                    let sub9t1=document.getElementById("sub9t1").value;
+                    let sub9t2=document.getElementById("sub9t2").value;
+                    let sub9exam=document.getElementById("sub9exam").value;
+                    let sub9result=Number(sub9t1) + Number(sub9t2) + Number(sub9exam);
+                    let sub9total=document.getElementById("sub8total").value=sub9result;
+                    
+                  
+                    document.getElementById("rsub9").innerHTML=sub9;
+                    document.getElementById("rsub9total").innerHTML=sub9result;
+
+        if (sub9total >= 70 && sub9total <= 100) {
+            document.getElementById("rsub9grade").innerHTML="A";
+            document.getElementById("rsub9remark").innerHTML="Excellent"
+        } else if (sub9total >= 60 && sub9total <= 69) {
+           document.getElementById("rsub89rade").innerHTML="B";
+            document.getElementById("rsub9remark").innerHTML="V.Good";
+        } else if (sub9total >= 50 && sub9total <= 59) {
+            document.getElementById("rsub9grade").innerHTML="C";
+            document.getElementById("rsub9remark").innerHTML="Good";
+        } else if (sub9total >= 45 && sub9total<=49) {
+            document.getElementById("rsub9grade").innerHTML="D";
+            document.getElementById("rsub9remark").innerHTML="Fair";
+        } else if (sub9total >= 40 && sub9total <= 44) {
+            document.getElementById("rsub9grade").innerHTML="E";
+            document.getElementById("rsub9remark").innerHTML="Poor";
+        } else if (sub9total >= 0 && sub9total <= 39) {
+            document.getElementById("rsub9grade").innerHTML="F";
+            document.getElementById("rsub9remark").innerHTML="Failed"
+        } else {
+            document.getElementById("rsub9remark").innerHTML="No Result"
+        }
+    }
+            </script>
+        </div>
+
+
+        <div id="result">
+            <h1 class="stud">Student Result</h1>
+            <table>
+                <tr class="full">
+                   <td >Fullname:</td>
+                   <td id="rfullname"></td>
+                    </tr>
+                    <tr class="cla">
+                   <td>Class:</td>
+                   <td id="rclass"></td>
+                </tr>
+                </table><br><br><br>
+
+                <table  border="1">
+                    <tr>
+                    <td colspan="1" style="font-size: xx-large; background-color: goldenrod;">Subject</td>
+                    <td style="font-size: xx-large; background-color: goldenrod;" colspan="1">Total</td>
+                    <td colspan="1" style="font-size: xx-large; background-color: goldenrod;">Grade</td>
+                    <td colspan="1" style="font-size: xx-large; background-color: goldenrod;">Remark</td>
+                    </tr>
+                <tr>
+                    <td id="rsub1" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub1total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub1grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub1remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub2" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub2total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub2grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub2remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub3" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub3total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub3grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub3remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub4" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub4total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub4grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub4remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub5" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub5total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub5grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub5remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub6" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub6total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub6grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub6remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub7" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub7total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub7grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub7remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub8" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub8total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub8grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub8remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+                <tr>
+                    <td id="rsub9" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub9total" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub9grade" style="width: 150px; height: 40px;"></td>
+                    <td id="rsub9remark" style="width: 150px; height: 40px;"></td>
+                </tr>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
